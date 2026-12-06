@@ -11,9 +11,9 @@ MCA candidate focused on building practical applications and continuously improv
 ### Languages
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
 
 ### Frontend
 
@@ -57,7 +57,7 @@ MCA candidate focused on building practical applications and continuously improv
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 ---
 
 ## 🤖 Machine Learning & AI Learning
@@ -185,7 +185,7 @@ Projects include experimenting with:
 ## 📚 Education
 
 **Master of Computer Applications (MCA)**  
-CGPA: 9.02 / 10.0
+CGPA: 9.08 / 10.0
 
 **Bachelor of Computer Science**  
 CGPA: 9.28 / 10.0
@@ -195,6 +195,7 @@ CGPA: 9.28 / 10.0
 ## 📫 Connect With Me
 
 - GitHub: [Vardhan-vendi](https://github.com/Vardhan-vendi)
+- LinkedIn – [Vardhan Babu Vendi](https://www.linkedin.com/in/vardhan-babu-vendi/)
 
 ---
 
