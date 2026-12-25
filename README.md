@@ -76,7 +76,7 @@ I build backend applications with Java and Spring Boot, and responsive web inter
 - Built the backend with Spring Boot and MySQL
 - Connected the React frontend to the backend through REST APIs
  
-<!-- Add links: [Backend](URL) | [Frontend](URL) -->
+[Backend](https://github.com/Vardhan-vendi/Spring_boot_projects/tree/main/BACKEND%20PROJECTS/applicanttrackingsystem) | [Frontend](https://github.com/Vardhan-vendi/Spring_boot_projects/tree/main/FRONTEND%20PROJECTS/application_tracking_system)
  
 ### Smart Shipment: Logistics Tracking System *(in progress)*
 `Java` `Spring Boot` `Spring Data JPA` `MySQL` `React.js`
@@ -84,22 +84,22 @@ I build backend applications with Java and Spring Boot, and responsive web inter
 - Developing a full-stack shipment management application
 - Implementing shipment creation and tracking
  
-<!-- Add link: [Backend](URL) -->
+[Backend](https://github.com/Vardhan-vendi/Spring_boot_projects/tree/main/BACKEND%20PROJECTS/smartshipment_logisticstrackingsystem)
  
 ### Task Management System
-`Java` `Spring Boot` `Spring Data JPA` `MySQL`
+`Java` `Spring Boot` `Spring Data JPA` `MySQL` `React.js`
  
-- Developed a backend application with REST APIs for managing tasks
-- Used Spring Data JPA for data persistence
+- Developed a full-stack application for managing tasks
+- Built REST APIs with Spring Boot and used Spring Data JPA for data persistence
  
-<!-- Add link: [Repository](URL) -->
+[Backend](https://github.com/Vardhan-vendi/Spring_boot_projects/tree/main/BACKEND%20PROJECTS/taskmanagementsystem) | [Frontend](https://github.com/Vardhan-vendi/Spring_boot_projects/tree/main/FRONTEND%20PROJECTS/taskmanagementsystem)
  
 ### Bank Account Management System
 `Java` `Spring Boot` `MySQL` `REST APIs`
  
 - Developed a backend application with REST endpoints for bank account operations
  
-<!-- Add link: [Repository](URL) -->
+[Backend](https://github.com/Vardhan-vendi/Spring_boot_projects/tree/main/BACKEND%20PROJECTS/bankaccountmanagementsystem)
  
 ### E-Commerce Application
 `MongoDB` `Express.js` `React.js` `Node.js`
@@ -115,12 +115,32 @@ I build backend applications with Java and Spring Boot, and responsive web inter
  
 <!-- Add link: [Repository](URL) -->
  
-### Java Console Applications
-`Core Java`
+---
  
-- Built menu-driven applications covering OOP, collections, exception handling, user input and control flow
+## Core Java Console Projects
  
-[Repository](https://github.com/Vardhan-vendi/JAVA-Proof-Of-Concepts)
+### HR Student Recruitment Screening System
+`Core Java` `OOP` `Scanner` `Nested If-Else`
+ 
+- Simulates an initial HR screening for Junior Java Developer and Java Trainee roles
+- Checks qualification, graduation year, percentage, active backlogs and technical skills (Core Java, SQL, Spring Boot)
+- Assesses experience, projects and internships, and confirms Hyderabad work location and interview availability
+ 
+### Restaurant Management System
+`Core Java` `Map` `Switch` `Loops`
+ 
+- Lets customers view the menu and order multiple items with quantities
+- Stores selections in a `Map`, calculates the total and generates an itemized bill
+- Handles invalid menu selections and quantities
+ 
+### Mobile Recharge Management System
+`Core Java` `Switch Expressions` `Methods` `Loops`
+ 
+- Offers Data, Unlimited, Talktime and SMS plans for Jio, Airtel, Vi and BSNL
+- Supports UPI, debit card, credit card and wallet payment selection, with cancellation
+- Generates recharge receipts and allows multiple recharges in one session
+ 
+[View the Java Proof of Concepts repository](https://github.com/Vardhan-vendi/JAVA-Proof-Of-Concepts)
  
 ---
  
@@ -130,17 +150,4 @@ I build backend applications with Java and Spring Boot, and responsive web inter
 |---|---|
 | Master of Computer Applications (MCA) | 9.08 / 10 |
 | Bachelor's Degree in Computer Science | 9.28 / 10 |
- 
----
- 
-## GitHub Statistics
- 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vardhan-vendi&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vardhan-vendi&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
-</p>
- 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Vardhan-vendi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
  
